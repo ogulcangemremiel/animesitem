@@ -8,14 +8,15 @@ Gece Nöbeti, tarayıcıda çalışan tek oyunculu bir hayatta kalma oyunudur. O
 
 ## Sunum akışı
 
-| Süre | Ekranda göster | Anlatılacak fikir |
+| 
 |---|---|---|
-| 0:00–0:30 | Fener Avlusu'nda hareket et. | Karakterin yönünü oyuncu belirler. Otomatik saldırılar konum seçimini önemli hâle getirir. |
-| 0:30–1:00 | Düşmanları yen, kristalleri topla. | Hasar sayıları ve geri itme, vuruşun sonucunu gösterir. Altın otomatik eklenir, deneyim için kristale yaklaşmak gerekir. |
-| 1:00–1:30 | İlk seviye seçiminde üç kartı karşılaştır. | Bir eklenti kısa vadede hayatta kalmayı kolaylaştırırken ileride bir silahı evrimleştirebilir. |
-| 1:30–2:00 | İlk boss'un turuncu alanını ve kalkan işaretlerini göster. | Alan kontrolü, hız ve hasar direnci aynı anda hesaplanır. İlk boss oyun süresinin 45. saniyesinde gelir. |
-| 2:00–2:30 | Haritada farklı bir bölgeye ilerle. | Bambu duvarları yolu değiştirir, buzda karakter kayar, mezarlıkta kırılan taşlardan düşman çıkar. |
-| 2:30–3:00 | Kodda `Night.tick` metodunu ve denge testini göster. | Oyun mantığı çizimden ayrıldığı için kurallar tarayıcı açmadan sınanabilir. |
+| 10:00–12:00 | fikir yürütme örnek projerelere bakma | 
+| 0:00–0:30 | websitesi tasarım görseller |
+| 0:30–1:00 | websitesi yönetici ayarları |
+| 1:00–1:30 | sakura oyunu |
+| 1:30–2:00 | sakura yakalama oyunu dengeleme |
+| 2:00–2:30 | gece nobeti oyunu |
+| 2:30–3:00 | gece noveti oyunu dengeleme |
 
 Seçim ekranlarında oyun saati durur. Sunum süresi kısaysa kurtadamın 3. dakikadan önce çıkmadığını `balance-test.mjs` üzerinden gösterebilirsin.
 
