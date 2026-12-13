@@ -1,0 +1,57 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Oyunlar | Sakura Yakalama</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#fff;background:radial-gradient(ellipse at 50% 40%,#281838,#0b0c23 72%);min-height:100vh;font:16px Arial,sans-serif}header{background:#07071a}nav,main{width:min(94%,1050px);margin:auto}nav,.bar,.hud{display:flex;align-items:center;gap:22px}nav img{width:95px}a,button{color:inherit;text-decoration:none;font:bold 16px Arial;cursor:pointer}nav a{padding:20px 0;color:#c6c4d4}nav a:last-child{border-bottom:3px solid #ff4058;color:white}main{padding:20px 0}.bar{justify-content:space-between;margin-bottom:16px}h1,h2,p{margin:0}h1{font-size:clamp(24px,4vw,38px);letter-spacing:-1px}button{border:0;background:#312945;padding:12px 17px;border-radius:12px}button:hover{filter:brightness(1.15)}.hud{padding:12px 16px;justify-content:space-between;background:#19182f;border-radius:18px 18px 0 0;font-weight:bold;font-variant-numeric:tabular-nums}.hud span{color:#ffafca}#lives{color:#ff587a;letter-spacing:3px}#stage{position:relative;height:clamp(360px,calc(100svh - 255px),680px);overflow:hidden;border-radius:0 0 18px 18px}canvas{width:100%;height:100%;touch-action:none;display:block}#veil{position:absolute;inset:0;display:grid;place-items:center;background:#160d3022;text-align:center}#box{width:min(90%,440px);padding:24px;border:1px solid #ffdaef42;border-radius:24px;background:#130e2ce8;box-shadow:0 15px 50px #150b3040}h2{font-size:clamp(26px,4vw,40px);letter-spacing:-1px}p{line-height:1.5;color:#e7dbee;margin:12px 0 18px}#go{background:#fa507a;padding:14px 34px}#help{text-align:center;color:#c1bad6;font-size:14px}#games{border:1px solid #42395b;background:#1b1831;color:white;border-radius:16px;min-width:280px}#games::backdrop{background:#08071ccb}#games button{display:block;margin:12px 0;width:100%}[hidden]{display:none!important}
+@media(max-width:650px){nav{gap:15px}nav img{width:72px}.hud{font-size:14px;gap:5px;padding:10px 6px;flex-wrap:wrap}.hud button,.bar button{font-size:14px;padding:9px}.bar{gap:4px}#lives{letter-spacing:0}#box{padding:18px}#stage{height:clamp(340px,calc(100svh - 230px),620px)}}
+@media(max-height:500px){header,.bar,#help{display:none}main{padding:0}#stage{height:calc(100svh - 70px)}#box{padding:10px}p{margin:6px}}
+#meter,#protection,#bonus{position:absolute;pointer-events:none;font-weight:1000;font-style:italic}
+#meter{top:9%;left:3%;transform-origin:left center;line-height:.95;letter-spacing:-.04em;-webkit-text-stroke:.025em #551b51}
+#meter small{display:block;font-size:max(13px,.37em);letter-spacing:.08em;margin-bottom:3px;-webkit-text-stroke:0}
+#protection{right:12px;top:12px;color:#ffdf70;text-shadow:0 2px 4px #231432;font-size:22px}
+#bonus{bottom:28%;left:50%;transform:translateX(-50%);white-space:nowrap;text-shadow:0 2px 5px #40143d;font-size:22px}
+#veil{z-index:2}
+#tips{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;color:#ebdaff;font-size:14px;line-height:1.5}
+@media(max-width:560px){.hud{font-size:13px;gap:4px}.hud button{font-size:13px;padding:7px}#tips{gap:6px}}
+#meter{top:5%}#combo{display:block;transform-origin:left center}
+#chain,#fever div{height:6px;background:#1a103caa;overflow:hidden;border-radius:6px;margin-top:7px}
+#chain{width:max(75px,1.75em)}
+#line,#heat{display:block;height:100%;background:#fff;transform-origin:left}
+#fever,#wind{position:absolute;pointer-events:none;left:50%;transform:translateX(-50%);text-align:center;font-weight:900}
+#fever{top:14px;width:min(32%,200px);font:italic 900 15px Arial;text-shadow:0 2px 4px #331d46}
+#fever div{height:10px;border:1px solid #ffddb5;margin-top:4px}
+#heat{background:linear-gradient(90deg,#ff4076,#ffdc48)}
+#fever.lit{color:#ffe644;filter:drop-shadow(0 0 7px orange)}
+#wind{top:26%;background:#17172dda;border:1px solid #f6d9ff;border-radius:22px;font-size:18px;padding:7px 16px;white-space:nowrap}
+#protection{max-width:29%;text-align:right;font-size:clamp(12px,2vw,19px)}
+@media(max-width:620px){#meter{top:13%}#protection{top:60px;overflow-wrap:anywhere}}
+#count{position:absolute;inset:0;display:grid;place-items:center;font:italic 1000 clamp(60px,12vw,112px) Arial;color:white;text-shadow:0 5px #b33271,0 0 26px #ff65b1;pointer-events:none}
+#wardrobe{background:#19182f;color:white;border:1px solid #64516b;text-align:center;border-radius:22px;width:min(560px,94vw)}
+#wardrobe::backdrop{background:#07071bd9}
+#closeShop{float:right}
+#costumes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+#costumes button{padding:10px 4px;line-height:1.5;border:2px solid transparent}
+#costumes .chosen{border-color:#ff83aa;background:#623455}
+#costumes button:disabled:not(.chosen){color:#aca4bd;cursor:default}
+#costumes canvas{width:85px;max-width:100%;height:auto;margin:auto}
+#shop,#coins,#balance{color:#ffda70}
+@media(max-width:640px){#costumes{grid-template-columns:repeat(2,1fr)}.hud{gap:5px}#shop{order:5;width:100%}#stage{height:clamp(315px,calc(100svh - 275px),600px)}}
+#edge{position:absolute;inset:0;pointer-events:none;--rim:clamp(12px,2.4vw,28px);--glow:#ffdf493d,transparent var(--rim);background:linear-gradient(to right,var(--glow)),linear-gradient(to left,var(--glow)),linear-gradient(to bottom,var(--glow)),linear-gradient(to top,var(--glow))}
+#rush{position:absolute;pointer-events:none;left:50%;transform:translateX(-50%);top:16%;background:#20172ef2;color:#ffdc78;border:1px solid #ffbb5a;font:italic 900 clamp(13px,2vw,18px) Arial;white-space:nowrap;padding:6px 12px;border-radius:16px}
+#rush.active{color:#fff;border-color:#fc7298;background:#51207fee}
+@media(max-width:620px){#rush{top:36%;font-size:13px}#wind{top:46%}}
+#stage{isolation:isolate}
+#streaks{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;pointer-events:none;mix-blend-mode:screen;opacity:.72;user-select:none}
+@media(prefers-reduced-motion:reduce){#streaks{opacity:.45}}
+@media(max-width:600px){.bar{flex-wrap:wrap}.bar h1{width:100%}}
+</style>
+<header><nav><a href="./index.html"><img id="logo" src="img/logo.png" alt="Anime"></a><a href="./index.html">Keşfet</a><a href="./oyunlar.html" aria-current="page">Oyunlar</a></nav></header>
+<main><div class="bar"><h1 id="title"></h1><a style="color:#ffd18e" href="./gece.html">Gece Nöbeti</a><a href="./oyunlar.html">Tüm oyunlar</a></div>
+<div class="hud"><div>Puan <span id="score">0</span></div><div>🥟 <span id="parts">0/4</span></div><button id="shop" aria-label="Kostümler">🪙 <span id="coins">0</span> · Kostümler</button><div>Rekor <span id="best">0</span></div><div id="lives">♥♥♥</div><button id="pause" disabled>Duraklat</button></div>
+<div id="stage"><canvas aria-label="Sakura Yakalama oyun alanı"></canvas><img hidden id="streaks" src="sakura-speed.gif" alt="" aria-hidden="true" draggable="false"><div id="edge" hidden></div><div id="rush" role="status" hidden></div><div id="meter" hidden><small>KOMBO</small><span id="combo">×0</span><div id="chain"><i id="line"></i></div></div><div id="fever" hidden><b id="heatLabel">FEVER</b><div><i id="heat"></i></div></div><div id="wind" hidden>❗ RÜZGÂR</div><div id="protection"></div><div id="count" hidden></div><div id="veil"><div id="box"><h2 id="heading">Sakura Yakalama</h2><p id="message">Karakterini kaydır ve çiçekleri yakala. Kaçırdığın her çiçek bir can götürür. Bombalardan kaç!</p><button id="go">Oyuna başla</button><a href="./gece.html" style="display:block;margin-top:10px;color:#ffd18e">Gece Nöbeti oyna</a></div></div></div>
+<p id="help">Fare, parmak veya yön tuşlarıyla hareket et. Halkalı sakura karşı tarafa düşer. Her 40 saniyede bir Yōkai gelir. Mor ruhlardan kaç, her isabet seni biraz daha yavaşlatır. 10 saniye çiçek yakalamazsan kombo sıfırlanır. Fever aktif değilken çubuk her 10 saniyede %10 azalır. Dolduğunda 8 saniye çift puan kazanırsın.</p><div id="tips"><span>🛡️ Tek vuruşluk kalkan · Fazlası kombo bonusu</span><span>⭐ DOKUNULMAZ</span><span>🥟 25 saniyede bir parça · 4 parçada pet</span><span>🌟 Altın sakura ×5</span><span>❄️ Buz · 5 sn</span><span>🧲 Mıknatıs · 6 sn</span><span>❤️ +1 can · En fazla 3</span></div></main>
+<dialog id="wardrobe"><button id="closeShop" aria-label="Kapat">×</button><h2>Kostümler</h2><p>🪙 <b id="balance"></b> · Her 25 puan için 1 altın</p><div id="costumes"></div><p>Altınlar tur bitince bu tarayıcıya kaydedilir.</p></dialog>
+<script type="module">
+import {sakura} from './sakura.js'
+const $=s=>document.querySelector(s)
+
+sakura($)
+</script></html>

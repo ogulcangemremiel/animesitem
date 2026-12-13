@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oyunlar</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 38%,#2c204a,transparent 70%),#0b0c23;color:#fff;font:16px system-ui,sans-serif;min-height:100svh}a{color:inherit;text-decoration:none}
+nav{display:flex;align-items:center;gap:28px;padding:19px max(5%,(100vw - 1080px)/2);background:#07071a;font-weight:700}nav img{width:92px;display:block}nav strong{color:#ff97bb}
+main{width:min(940px,91%);margin:auto;padding:clamp(38px,9vh,110px) 0 40px}h1{text-align:center;letter-spacing:-.04em;font-size:clamp(26px,4.1vw,46px);margin:0 0 36px}
+section{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+section a{background:#1c1b37;border:1px solid #ffffff24;border-radius:24px;overflow:hidden;transition:.2s;box-shadow:0 18px 45px #06051b50;--accent:#ffb7cf}section a+a{--accent:#9df1e6}
+section a:is(:hover,:focus-visible){transform:translateY(-6px);border-color:var(--accent)}
+svg{width:100%;display:block}article{padding:20px 24px 24px}h2{margin:0 0 6px;font-size:23px}p{margin:0;color:#c9c5df;font-size:15px;line-height:1.5}b{float:right;background:var(--accent);color:#221831;border-radius:50%;display:grid;place-items:center;width:42px;height:42px;margin:6px 0 0 12px}
+@media(max-width:680px){section{grid-template-columns:1fr;gap:18px}main{max-width:430px;padding-top:28px}h1{margin-bottom:22px}article{padding:14px 18px 18px}h2{font-size:20px}nav{gap:18px}}
+</style>
+<nav><a href="./index.html"><img id="logo" src="img/logo.png" alt="Anime"></a><a href="./index.html">Keşfet</a><strong>Oyunlar</strong></nav>
+<main><h1>Hangi oyunu oynamak istersin?</h1>
+<section>
+<a href="./sakura.html">
+<svg viewBox="0 0 440 246" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ff91bb"/><stop offset="1" stop-color="#ffedc6"/></linearGradient>
+<g id="petal"><path fill="#fff0f6" d="M0 0Q-17-16-5-25L0-21 5-25Q17-16 0 0"/></g>
+<g id="flower"><use href="#petal"/><use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/><circle r="5" fill="#ffb64f"/></g>
+<g id="ear"><path d="M0 0Q-24-56-10-73Q18-74 52-23" fill="#f57c37" stroke="#873950" stroke-width="6"/><path d="M4-13L-5-58Q18-45 33-22" fill="#ffccd2"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0H440V246H0Z"/>
+<circle cx="220" cy="147" r="124" fill="#fff3cd" opacity=".65"/>
+<path fill="#de6893" d="M0 0H157Q141 32 96 28Q95 56 57 53Q54 88 0 85M440 0H304Q313 37 353 30Q362 68 397 57Q403 91 440 95"/>
+<path fill="#ff88aa" d="M0 246V173Q57 128 101 184Q145 170 151 246M440 246V151Q400 125 359 177Q294 162 292 246"/>
+<use href="#flower" transform="translate(55 45) rotate(22)"/><use href="#flower" transform="translate(373 84) scale(.84)"/><use href="#flower" transform="translate(219 41) scale(.64)"/><use href="#flower" transform="translate(97 131) rotate(-30) scale(.63)"/>
+<g transform="translate(220 154)">
+<path d="M47 81Q144 70 116-27Q193 0 160 68Q142 116 40 96" fill="#fa8b35" stroke="#873950" stroke-width="6"/>
+<path d="M120-22Q170-3 164 40L145 29 135 43 119 31Z" fill="#fff4d9"/>
+<use href="#ear" x="-74" y="-27"/><use href="#ear" transform="translate(74 -27) scale(-1 1)"/>
+<ellipse rx="90" ry="72" fill="#ff983b" stroke="#873950" stroke-width="6"/>
+<path d="M-87-5Q-40-18 0 19Q40-18 87-5C85 91-85 91-87-5" fill="#fff4d9"/>
+<path d="M-49 1Q-39-17-28 1M28 1Q39-17 49 1" stroke="#51283e" stroke-width="7" fill="none" stroke-linecap="round"/>
+<ellipse cy="12" rx="8" ry="6" fill="#51283e"/><path d="M-14 23Q0 32 14 23Q11 55 0 49Q-12 50-14 23" fill="#ef6075" stroke="#51283e" stroke-width="4"/>
+<g fill="#ffacaa"><ellipse cx="-55" cy="17" rx="13" ry="7"/><ellipse cx="55" cy="17" rx="13" ry="7"/></g>
+<path d="M-78 64H78L62 108H-62Z" fill="#df7944" stroke="#873950" stroke-width="6"/>
+<use href="#flower" transform="translate(-29 64) scale(.8)"/><use href="#flower" transform="translate(19 61) rotate(23)"/>
+<g fill="#fff2db" stroke="#873950" stroke-width="5"><circle cx="-67" cy="68" r="19"/><circle cx="67" cy="68" r="19"/></g></g>
+<use href="#flower" transform="translate(32 222) rotate(45) scale(1.5)"/><use href="#flower" transform="translate(404 222)"/>
+</svg>
+<article><b aria-hidden="true">▶</b><h2>Sakura Yakalama</h2><p>Çiçekleri topla, komboyu sürdür!</p></article></a>
+<a href="./gece.html">
+<svg viewBox="0 0 440 246" aria-hidden="true">
+<defs><linearGradient id="night" x2="0" y2="1"><stop stop-color="#302668"/><stop offset="1" stop-color="#9784ea"/></linearGradient>
+<g id="ghost"><path d="M-31 28V0A31 31 0 0 1 31 0V28Q21 17 13 28T-5 28T-31 28" fill="#e1daff" stroke="#54479c" stroke-width="4"/><g fill="#443570"><ellipse cx="-11" rx="4" ry="7"/><ellipse cx="11" rx="4" ry="7"/><ellipse cy="11" rx="4" ry="5"/></g><path stroke="#ffa1c7" stroke-width="5" d="M-23 9h8M15 9h8"/></g>
+<path id="star" fill="#ffe9a6" d="M0-14L3-3 12 0 3 3 0 14-3 3-12 0-3-3Z"/>
+<path id="pine" d="M0-112L-29-59H-19L-42-22H-30L-55 18H55L30-22H42L19-59H29Z"/>
+</defs>
+<path fill="url(#night)" d="M0 0H440V246H0Z"/>
+<circle cx="222" cy="124" r="108" fill="#fff0bc" stroke="#ffe9b52e" stroke-width="19"/>
+<g fill="#383472"><use href="#pine" x="15" y="204"/><use href="#pine" x="105" y="232"/><use href="#pine" x="342" y="225"/><use href="#pine" x="428" y="184"/></g>
+<path d="M0 174Q130 212 212 198T440 169V246H0Z" fill="#1d254c"/>
+<use href="#star" x="38" y="32"/><use href="#star" x="128" y="68"/><use href="#star" x="314" y="31"/><use href="#star" x="403" y="119"/>
+<use href="#ghost" transform="translate(70 108) rotate(-18)"/><use href="#ghost" transform="translate(364 66) rotate(17) scale(.85)"/>
+<g stroke="#181833" stroke-linejoin="round" stroke-width="6">
+<path d="M200 176Q113 150 72 210L113 205 98 226Q166 216 200 176" fill="#ef596c"/>
+<path d="M179 165L146 243H295L260 158" fill="#237987"/>
+<path d="M129 134Q135 82 214 44Q300 67 311 135Q314 191 222 196Q115 185 129 134" fill="#4ccfc1"/>
+<path d="M152 141Q154 111 218 89Q286 107 288 141Q279 179 220 179Q156 174 152 141" fill="#212447"/>
+<path d="M157 177Q220 200 280 174L271 204Q218 223 167 204Z" fill="#ff7967"/>
+</g>
+<g fill="#fff2b7"><ellipse cx="190" cy="137" rx="10" ry="16"/><ellipse cx="249" cy="137" rx="10" ry="16"/></g>
+<path d="M211 150Q220 160 229 150" fill="none" stroke="#fff2b7" stroke-width="4" stroke-linecap="round"/>
+<path d="M184 83L215 62 243 77 215 72Z" fill="#adffee"/>
+<use href="#star" transform="translate(218 201) scale(1.3)"/>
+<g fill="#76ffe3" stroke="#cffff5" stroke-width="3"><path d="M334 137L352 165 334 193 316 165Z"/><path d="M58 176L68 193 58 210 48 193Z"/></g>
+</svg>
+<article><b aria-hidden="true">▶</b><h2>Gece Nöbeti</h2><p>Gece yaratıklarına karşı hayatta kal!</p></article></a>
+</section></main>
+<script></script></html>

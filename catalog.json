@@ -1,0 +1,132 @@
+{
+  "items": [
+    {
+      "title": "Boruto",
+      "genre": "Aksiyon",
+      "image": "img/trending/trend-1.jpg",
+      "id": "img/trending/trend-1.jpg",
+      "description": "Naruto’nun oğlu Boruto, babasının gölgesinden çıkıp kendi ninja yolunu çizmek ister."
+    },
+    {
+      "title": "Ensemble Stars!",
+      "genre": "Müzik",
+      "image": "img/trending/trend-2.jpg",
+      "id": "img/trending/trend-2.jpg",
+      "description": "Yumenosaki Akademisi’nde dört genç, müzikle okulun katı düzenini değiştirmeye çalışır."
+    },
+    {
+      "title": "Kizumonogatari",
+      "genre": "Gizem",
+      "image": "img/trending/trend-3.jpg",
+      "id": "img/trending/trend-3.jpg",
+      "description": "Araragi, yaralı bir vampire yardım edince insanlığını geri kazanmak için üç avcıyla yüzleşir."
+    },
+    {
+      "title": "Deniz Çocukları",
+      "genre": "Fantastik",
+      "image": "img/trending/trend-4.jpg",
+      "id": "img/trending/trend-4.jpg",
+      "description": "Ruka, denizde büyümüş iki kardeşle tanışır ve okyanustaki gizemli olayların peşine düşer."
+    },
+    {
+      "title": "Berserk",
+      "genre": "Aksiyon",
+      "image": "img/berserk.webp",
+      "id": "img/trending/trend-5.jpg",
+      "description": "Gezgin savaşçı Guts, Griffith’in liderliğindeki Şahin Takımı’na katılır. Dostlukları büyük bir sınavdan geçer."
+    },
+    {
+      "title": "Sword Art Online",
+      "genre": "Macera",
+      "image": "img/trending/trend-6.jpg",
+      "id": "img/trending/trend-6.jpg",
+      "description": "Sanal bir oyunda mahsur kalan Kirito, özgürlüğüne kavuşmak için Aincrad’ın katlarını aşmalıdır."
+    },
+    {
+      "title": "God Eater",
+      "genre": "Aksiyon",
+      "image": "img/godeater.webp",
+      "id": "img/popular/popular-1.jpg",
+      "description": "İnsanlığın son kaleleri, Aragami adlı yaratıklara karşı özel bir ekibin korumasına emanet edilir."
+    },
+    {
+      "title": "Fate/stay night: Unlimited Blade Works",
+      "genre": "Fantastik",
+      "image": "img/popular/popular-2.jpg",
+      "id": "img/popular/popular-2.jpg",
+      "description": "Shirou ve Rin, Kutsal Kâse Savaşı’nda birlikte hareket ederken Archer’ın geçmişiyle yüzleşir."
+    },
+    {
+      "title": "Fate/stay night: Heaven’s Feel",
+      "genre": "Fantastik",
+      "image": "img/popular/popular-3.jpg",
+      "id": "img/popular/popular-3.jpg",
+      "description": "Shirou, Kutsal Kâse Savaşı’nın karanlık yüzünü keşfederken Sakura’yı korumaya çalışır."
+    },
+    {
+      "title": "One Piece: Stampede",
+      "genre": "Macera",
+      "image": "img/popular/popular-4.jpg",
+      "id": "img/popular/popular-4.jpg",
+      "description": "Hasır Şapkalar, Roger’ın hazinesini bulmak için dünyanın en büyük korsan festivaline katılır."
+    },
+    {
+      "title": "Weathering With You",
+      "genre": "Romantik",
+      "image": "img/popular/popular-5.jpg",
+      "id": "img/popular/popular-5.jpg",
+      "description": "Tokyo’ya kaçan Hodaka, yağmurlu gökyüzünü bir duayla açabilen Hina ile tanışır."
+    },
+    {
+      "title": "Fate/stay night: Lost Butterfly",
+      "genre": "Fantastik",
+      "image": "img/popular/popular-6.jpg",
+      "id": "img/popular/popular-6.jpg",
+      "description": "Sakura’nın sakladığı sırlar ortaya çıkarken Shirou, idealleriyle sevdiği insan arasında kalır."
+    },
+    {
+      "title": "Attack on Titan",
+      "genre": "Aksiyon",
+      "image": "img/recent/recent-1.jpg",
+      "id": "img/recent/recent-1.jpg",
+      "description": "Duvarların ardında büyüyen Eren, devlerin saldırısından sonra dış dünyanın sırlarını araştırır."
+    },
+    {
+      "title": "Your Name",
+      "genre": "Romantik",
+      "image": "img/recent/recent-2.jpg",
+      "id": "img/recent/recent-2.jpg",
+      "description": "Mitsuha ve Taki, birbirlerinin bedeninde uyanmaya başlayınca aralarındaki bağı çözmeye çalışır."
+    },
+    {
+      "title": "Dr. Stone",
+      "genre": "Bilimkurgu",
+      "image": "img/recent/recent-3.jpg",
+      "id": "img/recent/recent-3.jpg",
+      "description": "İnsanlığın taşa dönmesinden binlerce yıl sonra Senku, bilimle uygarlığı yeniden kurmaya başlar."
+    },
+    {
+      "title": "Bakemonogatari",
+      "genre": "Gizem",
+      "image": "img/recent/recent-4.jpg",
+      "id": "img/recent/recent-4.jpg",
+      "description": "Araragi, doğaüstü olayların etkisindeki arkadaşlarına yardım ederken kendi geçmişiyle de yüzleşir."
+    },
+    {
+      "title": "Psycho-Pass",
+      "genre": "Bilimkurgu",
+      "image": "img/psychopass.webp",
+      "id": "img/recent/recent-5.jpg",
+      "description": "Bir sistemin suç eğilimini ölçtüğü gelecekte müfettiş Akane, adalet anlayışını sorgular."
+    },
+    {
+      "title": "Demon Slayer",
+      "genre": "Aksiyon",
+      "image": "img/recent/recent-6.jpg",
+      "id": "img/recent/recent-6.jpg",
+      "description": "Tanjiro, iblise dönüşen kız kardeşi Nezuko’yu yeniden insana dönüştürmenin yolunu arar."
+    }
+  ],
+  "owner": false,
+  "logo": "img/logo.png"
+}
